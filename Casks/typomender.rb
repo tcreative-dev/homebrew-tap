@@ -1,6 +1,6 @@
 cask "typomender" do
-  version "1.37.17"
-  sha256 "5b7466837271d152fd7ac7cb42b257bf8c84e414444599514b3390e3c3bb34d8"
+  version "1.38.2"
+  sha256 "96d9529bb905abfeebb7939f36a4e521fd34e83b3f6ae8296740d20ddc9468d1"
 
   url "https://tcreative.app/api/download/typomender/TypoMender-#{version}.dmg?source=brew"
   name "TypoMender"
